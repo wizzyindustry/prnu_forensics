@@ -1,0 +1,12 @@
+# Images and generated outputs (keep the repo code-only)
+data/
+results*/
+demo_data/
+demo_results/
+*.npy
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
