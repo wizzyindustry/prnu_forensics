@@ -129,6 +129,17 @@ The demo creates two folders:
 - `demo_data/` holds the synthetic test images.
 - `demo_results/` holds the results. See [section 7](#7-find-and-read-your-results).
 
+This is the `results.png` chart the demo produces:
+
+![Demo results: PCE and correlation for same-camera and different-camera images](docs/demo_results.png)
+
+- **Left:** PCE on a log scale. The 8 same-camera images (green) score around 115,000, far above the dashed threshold of 60. The 8 different-camera images (orange) score close to 0.
+- **Right:** the correlation ρ is about 0.66 for same-camera images and about 0 for different-camera images.
+
+The demo also saves the estimated fingerprint of the reference camera as `fingerprint.png`. It should look like fine, random grain with no visible scene:
+
+<img src="docs/demo_fingerprint.png" alt="Estimated PRNU fingerprint from the demo" width="300">
+
 > The demo's scores are much higher than real photos will give, because its fake fingerprint is deliberately strong. The demo only shows that the program works.
 
 ---
